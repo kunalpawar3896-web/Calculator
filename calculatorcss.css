@@ -1,0 +1,68 @@
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins' , sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    background: #D8EEF0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.calculator{
+    background: #81CDD2;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.calculator form input{
+    border: 0;
+    outline: 0;
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1) , 5px 5px 15px rgba(0, 0, 0, 0.2);
+    background: transparent;
+    font-size: 20px;
+    color:#F2FBFA;
+    margin: 10px;               /* For Space Between buttons */
+
+}
+
+form .display{
+    display: flex;
+    justify-content: flex-end;  /* will show content on right side */
+    margin: 20px 0;             /* 20 for top and bottom width 0 for background of button (calculator's body)*/
+}
+
+form .display input{
+    font-size: 45px;
+    text-align: right;
+    flex: 1;          
+    box-shadow: none;            /* increase the width of input box where we are going to see number which are given as input */
+
+}
+
+form input.equal{               /* If space is given between input and .equal it would not work */
+   width: 145px;
+   background-color : #FF7B6E;
+} 
+
+.display{
+    background-color: #accdc9;  /* choose one from above */
+   
+}
+
+form input.operator{
+    background-color : #FF7B6E;
+}
+
+/* General Reset */
+
+form input.operator1{
+    background-color : #FF7B6E;
+}
